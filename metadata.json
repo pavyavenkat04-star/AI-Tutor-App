@@ -1,0 +1,7 @@
+{
+  "name": "Lumina AI Tutor",
+  "description": "An advanced AI-powered learning platform that provides personalized tutoring, 24/7 assistance, and interactive curriculum tailored to every student's unique pace.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
